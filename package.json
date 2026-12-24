@@ -1,0 +1,21 @@
+{
+  "name": "illarionava-javascript",
+  "version": "1.0.0",
+  "description": "The task must be completed using any of the following programming languages (unless otherwise agreed in the consideration Telegram chat):",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/natalialabunskaia/illarionava-JavaScript.git"
+  },
+  "keywords": [],
+  "author": "Natalia Illarionova",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/natalialabunskaia/illarionava-JavaScript/issues"
+  },
+  "homepage": "https://github.com/natalialabunskaia/illarionava-JavaScript#readme"
+}
